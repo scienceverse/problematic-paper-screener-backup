@@ -1,5 +1,7 @@
 # Backup of the Problematic Paper Screener's fingerprint lists
 
+**Archived on 2026-12-20; no longer updated.** The same seven lists are now copied every day, unaltered, to [scienceverse/snapshots](https://github.com/scienceverse/snapshots/tree/data/databases/pps), with the same file names, for example `https://raw.githubusercontent.com/scienceverse/snapshots/data/databases/pps/tortured.csv`. metacheck reads that copy from version 0.6.0.39 on.
+
 This repository keeps an unaltered copy of the fingerprint lists of the [Problematic Paper Screener](https://dbrech.irit.fr/pls/apex/f?p=9999:1::::::) by Guillaume Cabanac, Cyril Labbé and Alexander Magazinov. The lists are theirs; this is only a backup, so that tools that screen texts against them, such as the `tortured_phrases` module of [metacheck](https://github.com/scienceverse/metacheck), keep working when the Screener's website cannot be reached. Please use the [Fingerprints page of the Screener](https://dbrech.irit.fr/pls/apex/f?p=9999:5::::::) as the source, and report new fingerprints there.
 
 Every Monday, a scheduled run ([.github/workflows/update.yml](.github/workflows/update.yml), [scripts/update.py](scripts/update.py)) downloads the lists and commits the ones that changed. A list is only replaced when the download is the list: a CSV file with the expected column names and at least 90% of the rows of the copy it replaces. The history of this repository therefore holds every earlier version.
